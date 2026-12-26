@@ -5,7 +5,7 @@ Copyright © 2026 Gabriele Maria Antonio Vella. Tutti i diritti riservati. / All
 ErmyLeaf è un software proprietario. I pacchetti pubblicati in questo repository sono concessi
 gratuitamente in **licenza d'uso personale, non esclusiva e non trasferibile**, alle condizioni dei
 **Termini d'uso e licenza** e delle **Condizioni della Open Beta** pubblicati sul sito ufficiale
-(https://ermy-anteprima.pages.dev/terms e https://ermy-anteprima.pages.dev/beta), che prevalgono su
+(https://ermyleaf.com/terms e https://ermyleaf.com/beta), che prevalgono su
 questo riassunto.
 
 Senza autorizzazione scritta del titolare non è consentito: ridistribuire, vendere, noleggiare o

@@ -6,7 +6,7 @@ Questo repository contiene **solo i pacchetti di installazione** di ErmyLeaf, l'
 leggere e annotare PDF, scrivere, creare flashcard e quiz. Il codice sorgente non è pubblico.
 This repository contains **only the installation packages** of ErmyLeaf. The source code is not public.
 
-Sito ufficiale / Official website: https://ermy-anteprima.pages.dev
+Sito ufficiale / Official website: https://ermyleaf.com
 Contatto / Contact: ermyleaf@gmail.com
 
 ## Scaricare / Download
