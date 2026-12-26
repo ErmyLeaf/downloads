@@ -1,0 +1,4 @@
+# Chiave pubblica di Gabriele Vella (ErmyLeaf) per verificare SHA256SUMS.txt.sig.
+# Impronta: SHA256:DskN2n6bU03SCYAyewVEKz6Zt13B7w5i5SyucIrfLZU (ED25519)
+# Verifica: ssh-keygen -Y verify -f allowed_signers -I ermyleaf@gmail.com -n file -s SHA256SUMS.txt.sig < SHA256SUMS.txt
+ermyleaf@gmail.com namespaces="file" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEx8uPvg/xNTFMiqXZBpZHhQGsMHrxyz33UtoQNficUT ErmyLeaf firma
