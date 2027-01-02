@@ -25,4 +25,4 @@ ErmyLeaf is proprietary software. The packages in this repository are licensed f
 resale, modification, decompilation (except where mandatory law allows it) and removal of notices
 are not allowed without written permission. Third-party components remain under their own licences.
 
-Contatto / Contact: ermyleaf@gmail.com
+Contatto / Contact: contact@ermyleaf.com

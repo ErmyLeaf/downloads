@@ -9,7 +9,7 @@ This repository holds the information about the **installation packages** of Erm
 security and how to verify the files. The source code is not public.
 
 Sito ufficiale / Official website: https://ermyleaf.com
-Contatto / Contact: ermyleaf@gmail.com
+Contatto / Contact: contact@ermyleaf.com
 
 ## Download temporaneamente sospesi / Downloads temporarily paused
 
@@ -39,6 +39,9 @@ ErmyLeaf published elsewhere.
 2. Firma dello sviluppatore sulle impronte / Developer signature on the checksums: salva i due testi
    della versione come `SHA256SUMS.txt` e `SHA256SUMS.txt.sig` (chiave pubblica in
    [`allowed_signers`](allowed_signers)). / Save the two texts of the version under those names.
+
+   `ermyleaf@gmail.com` è il nome registrato nella chiave di firma, non il contatto. / It is the name recorded in the
+   signing key, not the contact address.
 
    ```bash
    ssh-keygen -Y verify -f allowed_signers -I ermyleaf@gmail.com -n file -s SHA256SUMS.txt.sig < SHA256SUMS.txt
